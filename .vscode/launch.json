@@ -1,0 +1,36 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Convert Excel to YAML",
+            "type": "python",
+            "request": "launch",
+            "program": "${workspaceFolder}/scripts/excel_to_yaml_converter.py",
+            "args": [
+                "--input",
+                "bizglossary.xlsx",
+                "--output",
+                "./output",
+                "--strict"
+            ],
+            "console": "integratedTerminal",
+            "env": {
+                "PYTHONPATH": "${workspaceFolder}"
+            },
+            "cwd": "${workspaceFolder}"
+        },
+        {
+            "name": "Convert and Ingest",
+            "type": "python",
+            "request": "launch",
+            "program": "${workspaceFolder}/datahub_cli_integration.py",
+            "args": [
+                "bizglossary.xlsx"
+            ],
+            "console": "integratedTerminal",
+            "env": {
+                "DATAHUB_TOKEN": "${env:DATAHUB_TOKEN}"
+            }
+        }
+    ]
+}

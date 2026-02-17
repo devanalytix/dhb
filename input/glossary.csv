@@ -1,0 +1,6 @@
+Domain,Subdomain,Term,Definition,InheritFrom,Contains,Confidentiality,Privacy,Related Assets [Schema.table.column]
+Product and Servicing,Product Technical Info,Created By,User or System that created the material record,,,,,
+Product and Servicing,Product Strategic Master Data,Diameter,Diamter of Cylinder Packing or Product,,,,,
+Product and Servicing,Product Strategic Master Data,Industry Sector,Industry Segment where Product is markted,,,,,
+Product and Servicing,Product Naming and Branding,Display Article,Globally Defined Product,,,,,
+Product and Servicing,Product Strategic Master Data,Primary Brand,Cover Power Brand and Product,,,,,

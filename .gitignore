@@ -1,0 +1,50 @@
+# Virtual Environment
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.mypy_cache/
+.dmypy.json
+dmypy.json
+*.py,cover
+
+# VS Code
+.vscode/*.code-workspace
+.vscode/*.log
+.vscode/.history
+
+# Output files (except keep file)
+output/*
+!output/.gitkeep
+
+# Logs
+*.log
+*.log.*
+
+# OS files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# DataHub config
+datahub_credentials.json
+*.key
+*.pem
+
+# Environment variables
+.env
+.env.local
+.env.*.local
